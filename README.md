@@ -4,6 +4,14 @@
 
 # The Houseplant's Long Memory
 
+## 这句留言好笑在哪
+
+- The leaf has been held up since March, so the plant has waited for months.
+- All it ever wanted was one glass of water, a request almost too small to refuse.
+- Saying "once, just once" twice makes the tiny request sound even more patient.
+- The tone is polite guilt: it never shouts, yet the owner still feels caught out.
+- At 114 characters it stays well inside the 200-character limit, short and sharp.
+
 - Competition: The Houseplant's Long Memory
 - Slug: `u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47`
 - Prize: $2
